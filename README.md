@@ -38,6 +38,12 @@
   PDFs become editable documents with headings, lists, tables and pictures.
 - **Free.** No account and no word limit. Works offline.
 
+Looking for an alternative to [Grammarly](https://samratduttaofficial.github.io/Rewrite/grammarly-alternative.html),
+[QuillBot](https://samratduttaofficial.github.io/Rewrite/quillbot-alternative.html), [Wordtune](https://samratduttaofficial.github.io/Rewrite/wordtune-alternative.html),
+[LanguageTool](https://samratduttaofficial.github.io/Rewrite/languagetool-alternative.html), [Overleaf](https://samratduttaofficial.github.io/Rewrite/overleaf-alternative.html),
+[Microsoft Word](https://samratduttaofficial.github.io/Rewrite/word-alternative.html) or [Adobe Acrobat](https://samratduttaofficial.github.io/Rewrite/acrobat-alternative.html)? Each page says what
+Rewrite does and what it doesn't.
+
 ## Install
 
 Download the file for your system from the [website](https://samratduttaofficial.github.io/Rewrite/) or the
